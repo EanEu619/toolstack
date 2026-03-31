@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ToolStack — Stop Wasting Money on the Wrong Tools</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#09090b;--s:#18181b;--b:#3f3f46;--t:#fafafa;--m:#a1a1aa;--d:#71717a;--a:#3b82f6;--r:#f43f5e;--g:#22c55e;--p:#a855f7;--o:#f97316}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--t);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.w{max-width:580px;margin:0 auto;padding:0 20px}
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+@keyframes shimmer{0%{background-position:-200% 0}100%{background-position:200% 0}}
+.rv{opacity:0;animation:fadeUp .6s ease forwards}
+.d1{animation-delay:.1s}.d2{animation-delay:.15s}.d3{animation-delay:.2s}.d4{animation-delay:.25s}
+
+.btn{display:block;width:100%;padding:18px;border-radius:10px;border:none;background:var(--a);color:#fff;font-weight:700;font-size:16px;cursor:pointer;font-family:'DM Sans',sans-serif;letter-spacing:-.2px;transition:all .2s;text-align:center;text-decoration:none}
+.btn:hover{background:#2563eb;transform:translateY(-2px);box-shadow:0 8px 30px rgba(59,130,246,.3)}
+.btn:active{transform:translateY(0)}
+.btn-sub{font-size:11px;color:var(--d);text-align:center;margin-top:8px}
+.sec{padding:48px 0;border-bottom:1px solid rgba(63,63,70,.4)}
+.sec:last-of-type{border-bottom:none}
+h1,h2{font-family:'Syne',sans-serif;letter-spacing:-1.5px;line-height:1.08}
+.punch{font-family:'Syne',sans-serif;font-size:clamp(18px,4vw,24px);font-weight:800;color:var(--r);margin:20px 0 4px;letter-spacing:-.5px}
+
+.tool{background:var(--s);border:1px solid var(--b);border-radius:12px;padding:16px 18px;display:flex;gap:12px;align-items:center;margin-bottom:8px;transition:all .25s;cursor:pointer;text-decoration:none;color:inherit}
+.tool:hover{border-color:rgba(59,130,246,.4);transform:translateY(-1px)}
+.ti{width:40px;height:40px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-family:'Syne',sans-serif;font-size:16px;font-weight:700;flex-shrink:0}
+.tn{font-weight:600;font-size:14px}
+.td{font-size:12px;color:var(--m);margin-top:1px}
+.tt{font-size:10px;padding:2px 8px;border-radius:12px;font-weight:600;margin-left:auto;flex-shrink:0;white-space:nowrap}
+
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:16px 0}
+.gc{border-radius:10px;padding:16px;font-size:13px;line-height:1.5;color:var(--m)}
+.gc strong{color:var(--t);display:block;margin-bottom:4px;font-size:14px}
+
+@media(max-width:480px){.g2{grid-template-columns:1fr}h1{font-size:32px!important}}
+</style>
+</head>
+<body>
+<div class="w">
+
+<!-- ═══ HERO ═══ -->
+<section class="sec" style="text-align:center;padding-top:64px;border-bottom:none">
+  <div style="font-size:12px;font-weight:700;letter-spacing:3px;color:var(--d);text-transform:uppercase" class="rv d1">TOOLSTACK</div>
+  <h1 style="font-size:clamp(36px,8vw,54px);margin:24px 0 16px" class="rv d2">You're paying for<br>tools that <span style="background:linear-gradient(135deg,var(--a),var(--p));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-size:200% auto;animation:shimmer 3s linear infinite">don't work.</span></h1>
+  <p style="font-size:17px;color:var(--m);max-width:420px;margin:0 auto" class="rv d3">12 tabs. 6 subscriptions. $200/month. And you're still behind.</p>
+  <p class="punch rv d4">You're using the WRONG TOOLS.</p>
+  <div style="margin-top:28px" class="rv d4">
+    <a href="#go" class="btn">Show Me the Right Ones</a>
+    <p class="btn-sub">Free. No signup to browse.</p>
+  </div>
+</section>
+
+<!-- ═══ PAIN ═══ -->
+<section class="sec">
+  <h2 style="font-size:28px">You already know<br>something's off.</h2>
+  <p style="color:var(--m);margin:12px 0 0;font-size:15px;line-height:1.7">You forgot to cancel a free trial. You're paying for 3 apps that do the same thing. You spend more time switching tools than doing actual work. <strong style="color:var(--t)">That's $1,200–3,600/year — gone.</strong></p>
+  <div style="margin-top:24px"><a href="#go" class="btn">Fix This Now</a></div>
+</section>
+
+<!-- ═══ WRONG TOOLS ═══ -->
+<section class="sec">
+  <h2 style="font-size:28px">The problem isn't you.<br><span style="color:var(--r)">It's your tools.</span></h2>
+  <p style="color:var(--m);margin:12px 0 0;font-size:15px">9.4 apps per day. Most overlap. Most are overpriced. Nobody told you which ones actually work — because everyone recommending them was getting paid to lie.</p>
+  <p class="punch">You're using the WRONG TOOLS.</p>
+  <div style="margin-top:24px"><a href="#go" class="btn">Stop Overpaying</a></div>
+</section>
+
+<!-- ═══ SOLUTION ═══ -->
+<section class="sec" id="go">
+  <h2 style="font-size:28px">I tested 50+ tools.<br><span style="color:var(--a)">These 10 won.</span></h2>
+  <p style="color:var(--m);margin:0 0 20px;font-size:15px">30+ days on each. No sponsors. No BS. Only tools I'd pay for with my own money.</p>
+
+  <a href="#YOUR-JASPER-LINK" target="_blank" rel="noopener" class="tool">
+    <div class="ti" style="background:rgba(168,85,247,.1);color:var(--p)">J</div>
+    <div><div class="tn">Jasper AI</div><div class="td">Writes emails, copy, and posts in seconds</div></div>
+    <span class="tt" style="background:rgba(244,63,94,.1);color:var(--r)">Most popular</span>
+  </a>
+
+  <a href="#YOUR-NOTION-LINK" target="_blank" rel="noopener" class="tool">
+    <div class="ti" style="background:rgba(34,197,94,.1);color:var(--g)">N</div>
+    <div><div class="tn">Notion</div><div class="td">Replaced 4 apps. Notes, tasks, databases — one place</div></div>
+    <span class="tt" style="background:rgba(34,197,94,.1);color:var(--g)">Free plan</span>
+  </a>
+
+  <a href="#YOUR-CANVA-LINK" target="_blank" rel="noopener" class="tool">
+    <div class="ti" style="background:rgba(59,130,246,.1);color:var(--a)">C</div>
+    <div><div class="tn">Canva Pro</div><div class="td">Pro-level graphics. Zero design skills needed</div></div>
+    <span class="tt" style="background:rgba(59,130,246,.1);color:var(--a)">Free trial</span>
+  </a>
+
+  <a href="#YOUR-SYNTHESIA-LINK" target="_blank" rel="noopener" class="tool">
+    <div class="ti" style="background:rgba(244,63,94,.1);color:var(--r)">S</div>
+    <div><div class="tn">Synthesia</div><div class="td">Type text. Get a professional video. No camera</div></div>
+    <span class="tt" style="background:rgba(249,115,22,.1);color:var(--o)">AI Video</span>
+  </a>
+
+  <a href="#YOUR-CLICKUP-LINK" target="_blank" rel="noopener" class="tool">
+    <div class="ti" style="background:rgba(20,184,166,.1);color:#14b8a6">C</div>
+    <div><div class="tn">ClickUp</div><div class="td">Killed my Asana, Trello, and calendar app</div></div>
+    <span class="tt" style="background:rgba(34,197,94,.1);color:var(--g)">Free plan</span>
+  </a>
+
+  <a href="#YOUR-CONVERTKIT-LINK" target="_blank" rel="noopener" class="tool">
+    <div class="ti" style="background:rgba(249,115,22,.1);color:var(--o)">K</div>
+    <div><div class="tn">ConvertKit</div><div class="td">Email marketing that doesn't make you want to quit</div></div>
+    <span class="tt" style="background:rgba(34,197,94,.1);color:var(--g)">Free plan</span>
+  </a>
+
+  <a href="#YOUR-HOSTINGER-LINK" target="_blank" rel="noopener" class="tool">
+    <div class="ti" style="background:rgba(6,182,212,.1);color:#06b6d4">H</div>
+    <div><div class="tn">Hostinger</div><div class="td">Website live in 10 min. $2.99/mo. AI builder included</div></div>
+    <span class="tt" style="background:rgba(244,63,94,.1);color:var(--r)">Best value</span>
+  </a>
+
+  <a href="#YOUR-DESCRIPT-LINK" target="_blank" rel="noopener" class="tool">
+    <div class="ti" style="background:rgba(234,179,8,.1);color:#eab308">D</div>
+    <div><div class="tn">Descript</div><div class="td">Edit video by editing text. Filler words gone in 1 click</div></div>
+    <span class="tt" style="background:rgba(34,197,94,.1);color:var(--g)">Free plan</span>
+  </a>
+
+  <a href="#YOUR-NORDVPN-LINK" target="_blank" rel="noopener" class="tool">
+    <div class="ti" style="background:rgba(59,130,246,.1);color:var(--a)">N</div>
+    <div><div class="tn">NordVPN</div><div class="td">Your data isn't safe without this. One click. Done</div></div>
+    <span class="tt" style="background:rgba(244,63,94,.1);color:var(--r)">Top deal</span>
+  </a>
+
+  <a href="#YOUR-BEEHIIV-LINK" target="_blank" rel="noopener" class="tool">
+    <div class="ti" style="background:rgba(234,179,8,.1);color:#eab308">B</div>
+    <div><div class="tn">Beehiiv</div><div class="td">Newsletter + built-in referral engine + monetization</div></div>
+    <span class="tt" style="background:rgba(34,197,94,.1);color:var(--g)">Free plan</span>
+  </a>
+
+  <div style="margin-top:20px">
+    <a href="#cta" class="btn">Get the Free Toolkit Guide</a>
+    <p class="btn-sub">Setup instructions for every tool above.</p>
+  </div>
+</section>
+
+<!-- ═══ BENEFITS ═══ -->
+<section class="sec">
+  <h2 style="font-size:28px">What happens when<br>you <span style="color:var(--g)">fix your stack</span></h2>
+  <div style="margin:16px 0;font-size:15px;color:var(--m);line-height:2">
+    <div><strong style="color:var(--g)">&#10003;</strong>&ensp; Save $1,200–2,400/year in wasted subscriptions</div>
+    <div><strong style="color:var(--g)">&#10003;</strong>&ensp; Get 10+ hours back every single week</div>
+    <div><strong style="color:var(--g)">&#10003;</strong>&ensp; Stop app-hopping and second-guessing every tool</div>
+    <div><strong style="color:var(--g)">&#10003;</strong>&ensp; Look twice as professional without trying harder</div>
+    <div><strong style="color:var(--g)">&#10003;</strong>&ensp; Finally feel in control of your workflow</div>
+  </div>
+  <div style="margin-top:20px"><a href="#cta" class="btn">Take Control Today</a></div>
+</section>
+
+<!-- ═══ URGENCY ═══ -->
+<section class="sec" style="text-align:center">
+  <h2 style="font-size:28px">This is free right now.<br><span style="color:var(--r)">It won't be for long.</span></h2>
+  <p style="color:var(--m);margin:12px 0 0;font-size:15px">Premium version coming with exclusive deals and advanced guides. Get in while it costs nothing.</p>
+  <div style="margin-top:24px"><a href="#cta" class="btn">Get the System — $0</a></div>
+</section>
+
+<!-- ═══ FINAL CLOSE ═══ -->
+<section class="sec" style="border-bottom:none">
+  <h2 style="font-size:28px;text-align:center">Two versions of<br>next month.</h2>
+  <div class="g2">
+    <div class="gc" style="background:rgba(244,63,94,.06);border:1px solid rgba(244,63,94,.1)">
+      <strong>&#x2717; Do nothing</strong>
+      Same 12 tabs. Same $200/month bleeding. Same overwhelm. Same feeling of falling behind.
+    </div>
+    <div class="gc" style="background:rgba(34,197,94,.06);border:1px solid rgba(34,197,94,.1)">
+      <strong>&#x2713; Fix your stack</strong>
+      5 tools that handle everything. $100/month saved. 10 hours reclaimed. Total control.
+    </div>
+  </div>
+  <p class="punch" style="text-align:center">You're using the WRONG TOOLS.</p>
+  <p style="text-align:center;color:var(--m);font-size:14px;margin-top:4px">The guide is free. The tools are tested. The only cost is staying stuck.</p>
+</section>
+
+<!-- ═══ FINAL CTA ═══ -->
+<div id="cta" style="background:var(--s);border:1px solid rgba(59,130,246,.2);border-radius:14px;padding:32px 24px;text-align:center;margin:0 0 48px">
+  <h2 style="font-family:'Syne',sans-serif;font-size:22px;font-weight:800;letter-spacing:-.5px;margin-bottom:6px">Get the free AI Toolkit Guide</h2>
+  <p style="font-size:14px;color:var(--m);margin-bottom:16px">7 tools. Setup instructions. Weekly discoveries. No spam.</p>
+  <div style="display:flex;gap:8px;max-width:380px;margin:0 auto">
+    <input type="email" placeholder="Your best email" style="flex:1;padding:14px 16px;border-radius:10px;border:1px solid var(--b);background:var(--bg);color:var(--t);font-size:14px;font-family:'DM Sans',sans-serif;outline:none">
+    <button onclick="" style="padding:14px 22px;border-radius:10px;border:none;background:var(--a);color:#fff;font-weight:700;font-size:14px;cursor:pointer;font-family:'DM Sans',sans-serif;white-space:nowrap">Get Free Guide</button>
+  </div>
+  <p style="font-size:11px;color:var(--d);margin-top:10px">Join 2,000+ professionals. Unsubscribe anytime.</p>
+</div>
+
+<!-- ═══ FOOTER ═══ -->
+<footer style="text-align:center;padding:0 0 32px">
+  <div style="display:flex;gap:10px;justify-content:center;margin-bottom:16px">
+    <a href="#YOUR-TIKTOK" style="width:38px;height:38px;border-radius:8px;border:1px solid var(--b);display:flex;align-items:center;justify-content:center;transition:all .2s" title="TikTok"><svg width="16" height="16" fill="#a1a1aa" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.34-6.34V9.4a8.16 8.16 0 004.76 1.52V7.47a4.85 4.85 0 01-1-.78z"/></svg></a>
+    <a href="#YOUR-INSTAGRAM" style="width:38px;height:38px;border-radius:8px;border:1px solid var(--b);display:flex;align-items:center;justify-content:center;transition:all .2s" title="Instagram"><svg width="16" height="16" fill="#a1a1aa" viewBox="0 0 24 24"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.97.24 2.44.41a4.08 4.08 0 011.52.99c.44.44.77.91.99 1.52.17.47.36 1.27.41 2.44.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.24 1.97-.41 2.44a4.08 4.08 0 01-.99 1.52 4.08 4.08 0 01-1.52.99c-.47.17-1.27.36-2.44.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.97-.24-2.44-.41a4.08 4.08 0 01-1.52-.99 4.08 4.08 0 01-.99-1.52c-.17-.47-.36-1.27-.41-2.44C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.24-1.97.41-2.44a4.08 4.08 0 01.99-1.52 4.08 4.08 0 011.52-.99c.47-.17 1.27-.36 2.44-.41C8.42 2.17 8.8 2.16 12 2.16zM12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63a6.24 6.24 0 00-2.26 1.47A6.24 6.24 0 00.41 4.36C.11 5.12-.09 6 .07 7.27.01 8.55 0 8.97 0 12.22s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91a6.24 6.24 0 001.47 2.26 6.24 6.24 0 002.26 1.47c.76.3 1.64.5 2.91.56C8.55 24 8.97 24 12.22 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a6.5 6.5 0 003.73-3.73c.3-.76.5-1.64.56-2.91.06-1.28.07-1.7.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91A6.24 6.24 0 0022.34 1.9 6.24 6.24 0 0020.08.41C19.32.11 18.44-.09 17.17.07 15.89.01 15.47 0 12.22 0H12z"/><path d="M12 5.84a6.16 6.16 0 100 12.32 6.16 6.16 0 000-12.32zM12 16a4 4 0 110-8 4 4 0 010 8z"/><circle cx="18.41" cy="5.59" r="1.44"/></svg></a>
+    <a href="#YOUR-YOUTUBE" style="width:38px;height:38px;border-radius:8px;border:1px solid var(--b);display:flex;align-items:center;justify-content:center;transition:all .2s" title="YouTube"><svg width="16" height="16" fill="#a1a1aa" viewBox="0 0 24 24"><path d="M23.5 6.19a3.02 3.02 0 00-2.12-2.14C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.38.55A3.02 3.02 0 00.5 6.19 31.6 31.6 0 000 12a31.6 31.6 0 00.5 5.81 3.02 3.02 0 002.12 2.14c1.88.55 9.38.55 9.38.55s7.5 0 9.38-.55a3.02 3.02 0 002.12-2.14A31.6 31.6 0 0024 12a31.6 31.6 0 00-.5-5.81zM9.55 15.57V8.43L15.82 12l-6.27 3.57z"/></svg></a>
+  </div>
+  <p style="font-size:10px;color:var(--d);max-width:460px;margin:0 auto;line-height:1.6">Affiliate Disclosure: Some links are affiliate links. I may earn a commission at no extra cost to you. I only recommend tools I personally use. This keeps ToolStack free.</p>
+</footer>
+
+</div>
+</body>
+</html>
